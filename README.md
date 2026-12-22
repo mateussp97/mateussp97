@@ -1,87 +1,55 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=Mateus%20Paula&fontSize=70&fontAlignY=35&desc=Frontend-leaning%20Full-Stack%20Engineer&descAlignY=50" />
+<a href="https://www.mateuspaula.dev">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/header-still.webp">
+    <img src="assets/header.webp" width="100%" alt="Design. Build. Ship. Mateus Paula, senior full-stack and product engineer.">
+  </picture>
+</a>
 
-# Hi, I'm Mateus 👋
+I am a senior full-stack and product engineer in São Paulo with 9 years of experience, 7 of them building products for US startups in healthcare, fintech and e-commerce.
 
-I’m a **frontend-leaning full-stack engineer** with **9+ years of experience**, including **7+ years working with U.S. startups**.
+I lean front end, with deep experience in **React, Next.js and TypeScript**, and I own features end to end, from the PostgreSQL data model to the polished interface. AI is part of the product and of how I build it: coding agents every day, inside a disciplined workflow of planning, testing and review.
 
-My strongest area is building **product-heavy SaaS applications** with **React, Next.js, and TypeScript**, especially where **UX, performance, scalability, and product quality** matter a lot. I care deeply about turning complex workflows into interfaces that feel clear, polished, and reliable.
+**[mateuspaula.dev](https://www.mateuspaula.dev)** · [Experience](https://www.mateuspaula.dev/experience) · [LinkedIn](https://www.linkedin.com/in/mateus-s-06a81b123/) · [Email](mailto:mateusdesouzapaula97@gmail.com)
 
-Over the years, I’ve worked across **health-tech, legal-tech, fintech, marketing websites, CMS-driven platforms, and workflow-heavy internal tools**, often with high ownership from idea to production.
+## Selected work
 
-## What I do best
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.mateuspaula.dev/work/quiet-mind"><img src="assets/quiet-mind.webp" width="100%" alt="Quiet Mind dashboard: entry count, mood trend chart and recent journal entries"></a>
+      <br><b>Quiet Mind</b> · Own product
+      <br>An AI journal that reads the mood behind each entry and turns a month of writing into patterns you can see.
+      <br><a href="https://www.mateuspaula.dev/work/quiet-mind">Case study</a> · <a href="https://quiet-mind.vercel.app">Open the app</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.mateuspaula.dev/work/replayline"><img src="assets/replayline.webp" width="100%" alt="Replayline showing the timeline of a coding agent session, with its cost, tokens and errors"></a>
+      <br><b>Replayline</b> · Own product
+      <br>A viewer that shows what a coding agent did, spent and broke, and runs entirely in the browser.
+      <br><a href="https://www.mateuspaula.dev/work/replayline">Case study</a> · <a href="https://replayline.vercel.app">Open the app</a> · <a href="https://github.com/mateussp97/replayline">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.mateuspaula.dev/work/cantinho-feliz"><img src="assets/cantinho-feliz.webp" width="100%" alt="Home page of the Cantinho Feliz daycare website, with a playful headline in Portuguese"></a>
+      <br><b>Cantinho Feliz</b> · Client
+      <br>A warm, fast website for a community daycare in Brazil, with a gallery and a CMS its staff can run in Portuguese.
+      <br><a href="https://www.mateuspaula.dev/work/cantinho-feliz">Case study</a> · <a href="https://ceiccantinhofeliz.vercel.app">Visit the site</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.mateuspaula.dev/work/rebeca-paula"><img src="assets/rebeca-paula.webp" width="100%" alt="Home page of designer Rebeca Paula's portfolio: her name in large type over a row of projects"></a>
+      <br><b>Rebeca Paula</b> · Client
+      <br>A portfolio for a designer in São Paulo, where the work takes the stage and she runs the content herself.
+      <br><a href="https://www.mateuspaula.dev/work/rebeca-paula">Case study</a> · <a href="https://rebecapaula.vercel.app">Visit the site</a>
+    </td>
+  </tr>
+</table>
 
-- Build modern web applications with **React, Next.js, and TypeScript**
-- Create scalable, reusable frontend architectures
-- Work across frontend and backend when needed
-- Collaborate on **product decisions** and **UI/UX improvements**
-- Improve **performance, accessibility, SEO, and maintainability**
-- Translate complex business problems into intuitive product experiences
+## Stack
 
-## Technologies I work with most
+**Front end:** React, Next.js, TypeScript, JavaScript, TanStack Query, Zustand, Jotai, React Hook Form, Tailwind CSS, Chakra UI, styled-components, CSS Modules, Framer Motion
 
-### Frontend
-- React
-- Next.js
-- TypeScript
-- JavaScript
-- Tailwind CSS
-- CSS Modules
-- Styled Components
-- Chakra UI
-- Framer Motion
+**Back end:** Node.js, NestJS, Express.js, PostgreSQL, Supabase, Prisma, Drizzle, Zod
 
-### Backend / Full Stack
-- Node.js
-- Express
-- NestJS
-- PostgreSQL
-- Supabase
-- Prisma
-- Drizzle
+**CMS:** Sanity, Contentful, Prismic, Hygraph
 
-### State / Data / Forms
-- React Query / TanStack Query
-- Zustand
-- Jotai
-- Context API
-- React Hook Form
-- Zod
-
-### CMS / Content
-- Sanity
-- Contentful
-- Prismic
-- Hygraph
-
-## A few things I care about
-
-- Product thinking
-- Design systems
-- UX clarity
-- Accessibility
-- Performance
-- SEO
-- Clean architecture
-- Developer experience
-- Code quality
-- Fast iteration with high standards
-
-## Featured work
-
-### Quiet Mind
-A personal product I built end-to-end with a strong focus on UX, AI integration, and performance.
-
-- Live app: [quiet-mind.vercel.app](https://quiet-mind.vercel.app/)
-- Case study: [mateuspaula.dev/work/quiet-mind](https://mateuspaula.dev/work/quiet-mind)
-
-### Portfolio
-You can explore more of my work and case studies here:
-
-- Portfolio: [mateuspaula.dev](https://www.mateuspaula.dev/)
-- Work / Case Studies: [mateuspaula.dev/work](https://www.mateuspaula.dev/work)
-
-## Let’s connect
-
-- LinkedIn: [linkedin.com/in/mateus-s-06a81b123](https://www.linkedin.com/in/mateus-s-06a81b123/)
-- Portfolio: [mateuspaula.dev](https://www.mateuspaula.dev/)
-- Email: **mateusdesouzapaula97@gmail.com**
+**AI:** Vercel AI SDK, OpenAI
